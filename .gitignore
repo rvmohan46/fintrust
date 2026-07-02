@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+.venv/
+env/
+venv/
+ENV/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Databases & local logs
+*.db
+*.log
+*.pt
+*.json
+!vercel.json
+!package.json
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
